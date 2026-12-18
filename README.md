@@ -21,9 +21,10 @@ app.get("/:id", async (req, res) => {
 ```
 This is the code I had and it worked perfectly, but whenever I sent the link to a friend, the message object would disappear from my database. Then, I realized most message apps make a GET request to add the meta data (title, description, image, etc.). And this is why I had to change the code so that the user has to click a button to reveal the message, making a different request and then I can go ahead and delete it from the database.
 
+Port: 3000
+
 ## TODO's
 - [ ] Loading states
 - [X] error handling
 - [X] copy to clipboard
 - [ ] hashing
-- [ ] maybe use other type of uuid to prevent people of guessing a random url string and get a message
